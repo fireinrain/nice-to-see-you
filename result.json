@@ -1,6 +1,6 @@
 {
-  "counts": 290,
-  "last_check": "2026-11-28 13:53:47",
+  "counts": 287,
+  "last_check": "2026-11-29 05:01:21",
   "data": [
     {
       "ip": "124.156.202.172",
@@ -586,6 +586,17 @@
       "asn": "25820"
     },
     {
+      "ip": "43.160.247.81",
+      "port": 443,
+      "enable_tls": true,
+      "data_center": "SIN",
+      "region": "Asia Pacific",
+      "city": "Singapore",
+      "network_latency": "219 ms",
+      "download_speed": "7320 kB/s",
+      "asn": "132203"
+    },
+    {
       "ip": "43.134.87.15",
       "port": 443,
       "enable_tls": true,
@@ -1145,17 +1156,6 @@
       "network_latency": "176 ms",
       "download_speed": "15415 kB/s",
       "asn": "396856"
-    },
-    {
-      "ip": "95.181.189.29",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "LAX",
-      "region": "North America",
-      "city": "Los Angeles",
-      "network_latency": "58 ms",
-      "download_speed": "39076 kB/s",
-      "asn": "25820"
     },
     {
       "ip": "144.34.146.17",
@@ -2148,17 +2148,6 @@
       "asn": "400464"
     },
     {
-      "ip": "45.62.119.94",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "LAX",
-      "region": "North America",
-      "city": "Los Angeles",
-      "network_latency": "10 ms",
-      "download_speed": "238530 kB/s",
-      "asn": "25820"
-    },
-    {
       "ip": "67.230.190.32",
       "port": 443,
       "enable_tls": true,
@@ -2632,17 +2621,6 @@
       "asn": "63949"
     },
     {
-      "ip": "89.208.242.102",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "SJC",
-      "region": "North America",
-      "city": "San Jose",
-      "network_latency": "61 ms",
-      "download_speed": "35898 kB/s",
-      "asn": "25820"
-    },
-    {
       "ip": "66.112.214.124",
       "port": 443,
       "enable_tls": true,
@@ -2992,17 +2970,6 @@
       "city": "Los Angeles",
       "network_latency": "56 ms",
       "download_speed": "0 kB/s",
-      "asn": "25820"
-    },
-    {
-      "ip": "176.122.137.72",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "SJC",
-      "region": "North America",
-      "city": "San Jose",
-      "network_latency": "61 ms",
-      "download_speed": "66025 kB/s",
       "asn": "25820"
     },
     {
