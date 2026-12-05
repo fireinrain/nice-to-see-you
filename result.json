@@ -1,6 +1,6 @@
 {
-  "counts": 418,
-  "last_check": "2026-12-05 13:06:33",
+  "counts": 411,
+  "last_check": "2026-12-06 05:03:24",
   "data": [
     {
       "ip": "124.156.202.172",
@@ -328,8 +328,8 @@
       "data_center": "LAX",
       "region": "North America",
       "city": "Los Angeles",
-      "network_latency": "10 ms",
-      "download_speed": "99070 kB/s",
+      "network_latency": "43 ms",
+      "download_speed": "99090 kB/s",
       "asn": "906"
     },
     {
@@ -859,6 +859,17 @@
       "network_latency": "10 ms",
       "download_speed": "0 kB/s",
       "asn": "906"
+    },
+    {
+      "ip": "47.242.244.23",
+      "port": 443,
+      "enable_tls": true,
+      "data_center": "HKG",
+      "region": "Asia Pacific",
+      "city": "Hong Kong",
+      "network_latency": "195 ms",
+      "download_speed": "19772 kB/s",
+      "asn": "45102"
     },
     {
       "ip": "144.34.232.129",
@@ -1497,17 +1508,6 @@
       "network_latency": "149 ms",
       "download_speed": "13922 kB/s",
       "asn": "400464"
-    },
-    {
-      "ip": "65.49.231.168",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "LAX",
-      "region": "North America",
-      "city": "Los Angeles",
-      "network_latency": "26 ms",
-      "download_speed": "63304 kB/s",
-      "asn": "25820"
     },
     {
       "ip": "104.64.205.117",
@@ -2247,17 +2247,6 @@
       "asn": "45102"
     },
     {
-      "ip": "61.224.109.56",
-      "port": 8443,
-      "enable_tls": true,
-      "data_center": "TPE",
-      "region": "Asia Pacific",
-      "city": "Taipei",
-      "network_latency": "180 ms",
-      "download_speed": "4045 kB/s",
-      "asn": "3462"
-    },
-    {
       "ip": "154.17.4.240",
       "port": 443,
       "enable_tls": true,
@@ -2475,17 +2464,6 @@
       "city": "Newark",
       "network_latency": "19 ms",
       "download_speed": "62463 kB/s",
-      "asn": "25820"
-    },
-    {
-      "ip": "65.49.231.77",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "YVR",
-      "region": "North America",
-      "city": "Vancouver",
-      "network_latency": "79 ms",
-      "download_speed": "29395 kB/s",
       "asn": "25820"
     },
     {
@@ -2874,17 +2852,6 @@
       "asn": "25820"
     },
     {
-      "ip": "156.244.43.22",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "DXB",
-      "region": "Middle East",
-      "city": "Dubai",
-      "network_latency": "234 ms",
-      "download_speed": "48 kB/s",
-      "asn": "138915"
-    },
-    {
       "ip": "144.34.232.24",
       "port": 443,
       "enable_tls": true,
@@ -3138,17 +3105,6 @@
       "asn": "25820"
     },
     {
-      "ip": "45.62.126.145",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "LAX",
-      "region": "North America",
-      "city": "Los Angeles",
-      "network_latency": "59 ms",
-      "download_speed": "40319 kB/s",
-      "asn": "25820"
-    },
-    {
       "ip": "144.34.234.64",
       "port": 443,
       "enable_tls": true,
@@ -3180,17 +3136,6 @@
       "network_latency": "144 ms",
       "download_speed": "14014 kB/s",
       "asn": "400464"
-    },
-    {
-      "ip": "220.135.234.132",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "SIN",
-      "region": "Asia Pacific",
-      "city": "Singapore",
-      "network_latency": "166 ms",
-      "download_speed": "3894 kB/s",
-      "asn": "3462"
     },
     {
       "ip": "61.216.113.194",
@@ -3598,17 +3543,6 @@
       "network_latency": "58 ms",
       "download_speed": "0 kB/s",
       "asn": "25820"
-    },
-    {
-      "ip": "61.224.115.194",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "TPE",
-      "region": "Asia Pacific",
-      "city": "Taipei",
-      "network_latency": "166 ms",
-      "download_speed": "5113 kB/s",
-      "asn": "3462"
     },
     {
       "ip": "8.222.155.193",
@@ -4346,17 +4280,6 @@
       "network_latency": "134 ms",
       "download_speed": "12346 kB/s",
       "asn": "45102"
-    },
-    {
-      "ip": "104.243.19.145",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "LAX",
-      "region": "North America",
-      "city": "Los Angeles",
-      "network_latency": "50 ms",
-      "download_speed": "105651 kB/s",
-      "asn": "25820"
     },
     {
       "ip": "116.251.217.65",
