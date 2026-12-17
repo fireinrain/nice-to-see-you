@@ -1,6 +1,6 @@
 {
-  "counts": 410,
-  "last_check": "2026-12-17 06:08:22",
+  "counts": 409,
+  "last_check": "2026-12-17 12:22:55",
   "data": [
     {
       "ip": "144.34.149.230",
@@ -276,17 +276,6 @@
       "network_latency": "164 ms",
       "download_speed": "16001 kB/s",
       "asn": "63949"
-    },
-    {
-      "ip": "154.17.238.82",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "LAX",
-      "region": "North America",
-      "city": "Los Angeles",
-      "network_latency": "34 ms",
-      "download_speed": "0 kB/s",
-      "asn": "906"
     },
     {
       "ip": "176.122.144.208",
@@ -639,6 +628,17 @@
       "network_latency": "9 ms",
       "download_speed": "213946 kB/s",
       "asn": "25820"
+    },
+    {
+      "ip": "60.246.23.48",
+      "port": 443,
+      "enable_tls": true,
+      "data_center": "MFM",
+      "region": "Asia Pacific",
+      "city": "Macau",
+      "network_latency": "215 ms",
+      "download_speed": "8104 kB/s",
+      "asn": "4609"
     },
     {
       "ip": "104.194.79.122",
@@ -3963,17 +3963,6 @@
       "asn": "25820"
     },
     {
-      "ip": "35.206.247.113",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "TPE",
-      "region": "Asia Pacific",
-      "city": "Taipei",
-      "network_latency": "140 ms",
-      "download_speed": "14988 kB/s",
-      "asn": "19527"
-    },
-    {
       "ip": "95.169.6.159",
       "port": 443,
       "enable_tls": true,
@@ -4106,15 +4095,15 @@
       "asn": "25820"
     },
     {
-      "ip": "154.17.225.155",
+      "ip": "59.127.177.184",
       "port": 443,
       "enable_tls": true,
-      "data_center": "ORD",
-      "region": "North America",
-      "city": "Chicago",
-      "network_latency": "67 ms",
-      "download_speed": "10129 kB/s",
-      "asn": "906"
+      "data_center": "TPE",
+      "region": "Asia Pacific",
+      "city": "Taipei",
+      "network_latency": "195 ms",
+      "download_speed": "3592 kB/s",
+      "asn": "TW_CIDR"
     },
     {
       "ip": "8.219.195.31",
