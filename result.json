@@ -1,6 +1,6 @@
 {
   "counts": 433,
-  "last_check": "2026-12-22 06:06:13",
+  "last_check": "2026-12-22 12:57:10",
   "data": [
     {
       "ip": "35.206.241.39",
@@ -671,17 +671,6 @@
       "city": "Los Angeles",
       "network_latency": "68 ms",
       "download_speed": "42788 kB/s",
-      "asn": "25820"
-    },
-    {
-      "ip": "216.24.179.62",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "LAX",
-      "region": "North America",
-      "city": "Los Angeles",
-      "network_latency": "54 ms",
-      "download_speed": "21479 kB/s",
       "asn": "25820"
     },
     {
@@ -4313,6 +4302,17 @@
       "network_latency": "81 ms",
       "download_speed": "65233 kB/s",
       "asn": "25820"
+    },
+    {
+      "ip": "59.127.177.184",
+      "port": 443,
+      "enable_tls": true,
+      "data_center": "TPE",
+      "region": "Asia Pacific",
+      "city": "Taipei",
+      "network_latency": "195 ms",
+      "download_speed": "3592 kB/s",
+      "asn": "TW_CIDR"
     },
     {
       "ip": "104.224.170.119",
