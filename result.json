@@ -1,6 +1,6 @@
 {
-  "counts": 474,
-  "last_check": "2026-12-27 02:44:36",
+  "counts": 433,
+  "last_check": "2026-12-28 12:10:20",
   "data": [
     {
       "ip": "35.206.241.39",
@@ -14,17 +14,6 @@
       "asn": "19527"
     },
     {
-      "ip": "206.237.0.3",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "HKG",
-      "region": "Asia Pacific",
-      "city": "Hong Kong",
-      "network_latency": "180 ms",
-      "download_speed": "6585 kB/s",
-      "asn": "932"
-    },
-    {
       "ip": "144.34.149.230",
       "port": 443,
       "enable_tls": true,
@@ -34,6 +23,17 @@
       "network_latency": "70 ms",
       "download_speed": "41658 kB/s",
       "asn": "25820"
+    },
+    {
+      "ip": "206.237.0.3",
+      "port": 443,
+      "enable_tls": true,
+      "data_center": "HKG",
+      "region": "Asia Pacific",
+      "city": "Hong Kong",
+      "network_latency": "180 ms",
+      "download_speed": "6585 kB/s",
+      "asn": "932"
     },
     {
       "ip": "199.193.124.159",
@@ -190,17 +190,6 @@
       "asn": "4760"
     },
     {
-      "ip": "211.75.198.213",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "KHH",
-      "region": "Asia Pacific",
-      "city": "Kaohsiung City",
-      "network_latency": "133 ms",
-      "download_speed": "15576 kB/s",
-      "asn": "3462"
-    },
-    {
       "ip": "65.49.197.52",
       "port": 443,
       "enable_tls": true,
@@ -265,17 +254,6 @@
       "network_latency": "205 ms",
       "download_speed": "9398 kB/s",
       "asn": "4760"
-    },
-    {
-      "ip": "36.230.2.161",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "TPE",
-      "region": "Asia Pacific",
-      "city": "Taipei",
-      "network_latency": "166 ms",
-      "download_speed": "17241 kB/s",
-      "asn": "3462"
     },
     {
       "ip": "45.59.187.119",
@@ -410,17 +388,6 @@
       "asn": "906"
     },
     {
-      "ip": "59.120.87.100",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "KHH",
-      "region": "Asia Pacific",
-      "city": "Kaohsiung City",
-      "network_latency": "176 ms",
-      "download_speed": "15243 kB/s",
-      "asn": "3462"
-    },
-    {
       "ip": "8.222.70.238",
       "port": 443,
       "enable_tls": true,
@@ -553,17 +520,6 @@
       "asn": "SG_CIDR"
     },
     {
-      "ip": "220.130.62.231",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "KHH",
-      "region": "Asia Pacific",
-      "city": "Kaohsiung City",
-      "network_latency": "190 ms",
-      "download_speed": "9562 kB/s",
-      "asn": "3462"
-    },
-    {
       "ip": "23.106.154.54",
       "port": 443,
       "enable_tls": true,
@@ -573,17 +529,6 @@
       "network_latency": "56 ms",
       "download_speed": "36048 kB/s",
       "asn": "25820"
-    },
-    {
-      "ip": "114.43.151.138",
-      "port": 8443,
-      "enable_tls": true,
-      "data_center": "TPE",
-      "region": "Asia Pacific",
-      "city": "Taipei",
-      "network_latency": "160 ms",
-      "download_speed": "18108 kB/s",
-      "asn": "3462"
     },
     {
       "ip": "69.194.14.205",
@@ -716,17 +661,6 @@
       "network_latency": "227 ms",
       "download_speed": "2410 kB/s",
       "asn": "132203"
-    },
-    {
-      "ip": "211.75.198.215",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "KHH",
-      "region": "Asia Pacific",
-      "city": "Kaohsiung City",
-      "network_latency": "131 ms",
-      "download_speed": "8740 kB/s",
-      "asn": "3462"
     },
     {
       "ip": "23.105.194.212",
@@ -1037,17 +971,6 @@
       "asn": "25820"
     },
     {
-      "ip": "173.242.117.143",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "LAX",
-      "region": "North America",
-      "city": "Los Angeles",
-      "network_latency": "57 ms",
-      "download_speed": "0 kB/s",
-      "asn": "25820"
-    },
-    {
       "ip": "216.24.176.206",
       "port": 443,
       "enable_tls": true,
@@ -1167,6 +1090,17 @@
       "network_latency": "62 ms",
       "download_speed": "38746 kB/s",
       "asn": "25820"
+    },
+    {
+      "ip": "202.95.22.170",
+      "port": 443,
+      "enable_tls": true,
+      "data_center": "HKG",
+      "region": "Asia Pacific",
+      "city": "Hong Kong",
+      "network_latency": "182 ms",
+      "download_speed": "274 kB/s",
+      "asn": "SG_CIDR"
     },
     {
       "ip": "140.245.98.95",
@@ -1433,17 +1367,6 @@
       "asn": "19527"
     },
     {
-      "ip": "132.226.3.187",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "NRT",
-      "region": "Asia Pacific",
-      "city": "Tokyo",
-      "network_latency": "164 ms",
-      "download_speed": "10161 kB/s",
-      "asn": "31898"
-    },
-    {
       "ip": "116.86.90.173",
       "port": 8443,
       "enable_tls": true,
@@ -1453,17 +1376,6 @@
       "network_latency": "227 ms",
       "download_speed": "3523 kB/s",
       "asn": "SG_CIDR"
-    },
-    {
-      "ip": "154.17.6.182",
-      "port": 8443,
-      "enable_tls": true,
-      "data_center": "LAX",
-      "region": "North America",
-      "city": "Los Angeles",
-      "network_latency": "64 ms",
-      "download_speed": "50362 kB/s",
-      "asn": "906"
     },
     {
       "ip": "35.206.223.148",
@@ -1508,28 +1420,6 @@
       "network_latency": "203 ms",
       "download_speed": "5161 kB/s",
       "asn": "9312"
-    },
-    {
-      "ip": "59.120.87.253",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "KHH",
-      "region": "Asia Pacific",
-      "city": "Kaohsiung City",
-      "network_latency": "174 ms",
-      "download_speed": "15328 kB/s",
-      "asn": "3462"
-    },
-    {
-      "ip": "211.75.198.216",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "KHH",
-      "region": "Asia Pacific",
-      "city": "Kaohsiung City",
-      "network_latency": "130 ms",
-      "download_speed": "7991 kB/s",
-      "asn": "3462"
     },
     {
       "ip": "104.225.237.160",
@@ -1785,17 +1675,6 @@
       "asn": "4785"
     },
     {
-      "ip": "220.130.204.10",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "KHH",
-      "region": "Asia Pacific",
-      "city": "Kaohsiung City",
-      "network_latency": "190 ms",
-      "download_speed": "8162 kB/s",
-      "asn": "3462"
-    },
-    {
       "ip": "8.217.180.234",
       "port": 443,
       "enable_tls": true,
@@ -1805,17 +1684,6 @@
       "network_latency": "160 ms",
       "download_speed": "19986 kB/s",
       "asn": "45102"
-    },
-    {
-      "ip": "36.230.27.233",
-      "port": 8443,
-      "enable_tls": true,
-      "data_center": "TPE",
-      "region": "Asia Pacific",
-      "city": "Taipei",
-      "network_latency": "177 ms",
-      "download_speed": "6190 kB/s",
-      "asn": "3462"
     },
     {
       "ip": "38.147.187.224",
@@ -1961,28 +1829,6 @@
       "asn": "25820"
     },
     {
-      "ip": "118.166.4.43",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "TPE",
-      "region": "Asia Pacific",
-      "city": "Taipei",
-      "network_latency": "147 ms",
-      "download_speed": "22444 kB/s",
-      "asn": "3462"
-    },
-    {
-      "ip": "220.130.204.14",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "KHH",
-      "region": "Asia Pacific",
-      "city": "Kaohsiung City",
-      "network_latency": "199 ms",
-      "download_speed": "20946 kB/s",
-      "asn": "3462"
-    },
-    {
       "ip": "140.83.50.165",
       "port": 443,
       "enable_tls": true,
@@ -2005,17 +1851,6 @@
       "asn": "SG_CIDR"
     },
     {
-      "ip": "118.232.199.179",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "TPE",
-      "region": "Asia Pacific",
-      "city": "Taipei",
-      "network_latency": "129 ms",
-      "download_speed": "13218 kB/s",
-      "asn": "TW_CIDR"
-    },
-    {
       "ip": "62.106.70.146",
       "port": 2083,
       "enable_tls": true,
@@ -2025,6 +1860,17 @@
       "network_latency": "184 ms",
       "download_speed": "27682 kB/s",
       "asn": "3258"
+    },
+    {
+      "ip": "118.232.199.179",
+      "port": 443,
+      "enable_tls": true,
+      "data_center": "TPE",
+      "region": "Asia Pacific",
+      "city": "Taipei",
+      "network_latency": "129 ms",
+      "download_speed": "13218 kB/s",
+      "asn": "TW_CIDR"
     },
     {
       "ip": "156.59.39.162",
@@ -2137,17 +1983,6 @@
       "asn": "25820"
     },
     {
-      "ip": "114.32.9.68",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "TPE",
-      "region": "Asia Pacific",
-      "city": "Taipei",
-      "network_latency": "178 ms",
-      "download_speed": "3771 kB/s",
-      "asn": "3462"
-    },
-    {
       "ip": "172.96.16.48",
       "port": 443,
       "enable_tls": true,
@@ -2157,17 +1992,6 @@
       "network_latency": "59 ms",
       "download_speed": "39968 kB/s",
       "asn": "25820"
-    },
-    {
-      "ip": "220.130.204.15",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "KHH",
-      "region": "Asia Pacific",
-      "city": "Kaohsiung City",
-      "network_latency": "189 ms",
-      "download_speed": "20867 kB/s",
-      "asn": "3462"
     },
     {
       "ip": "216.24.177.36",
@@ -2223,17 +2047,6 @@
       "network_latency": "25 ms",
       "download_speed": "128107 kB/s",
       "asn": "25820"
-    },
-    {
-      "ip": "220.130.62.235",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "KHH",
-      "region": "Asia Pacific",
-      "city": "Kaohsiung City",
-      "network_latency": "192 ms",
-      "download_speed": "10364 kB/s",
-      "asn": "3462"
     },
     {
       "ip": "219.76.13.170",
@@ -2300,28 +2113,6 @@
       "network_latency": "68 ms",
       "download_speed": "60552 kB/s",
       "asn": "25820"
-    },
-    {
-      "ip": "220.130.62.232",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "KHH",
-      "region": "Asia Pacific",
-      "city": "Kaohsiung City",
-      "network_latency": "189 ms",
-      "download_speed": "12614 kB/s",
-      "asn": "3462"
-    },
-    {
-      "ip": "203.69.11.68",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "KHH",
-      "region": "Asia Pacific",
-      "city": "Kaohsiung City",
-      "network_latency": "131 ms",
-      "download_speed": "8851 kB/s",
-      "asn": "3462"
     },
     {
       "ip": "69.194.15.67",
@@ -2399,28 +2190,6 @@
       "network_latency": "159 ms",
       "download_speed": "36470 kB/s",
       "asn": "906"
-    },
-    {
-      "ip": "23.27.48.235",
-      "port": 9443,
-      "enable_tls": true,
-      "data_center": "HKG",
-      "region": "Asia Pacific",
-      "city": "Hong Kong",
-      "network_latency": "206 ms",
-      "download_speed": "1092 kB/s",
-      "asn": "9312"
-    },
-    {
-      "ip": "36.230.27.233",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "TPE",
-      "region": "Asia Pacific",
-      "city": "Taipei",
-      "network_latency": "169 ms",
-      "download_speed": "11306 kB/s",
-      "asn": "3462"
     },
     {
       "ip": "110.239.85.27",
@@ -2544,17 +2313,6 @@
       "asn": "132203"
     },
     {
-      "ip": "118.166.3.119",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "TPE",
-      "region": "Asia Pacific",
-      "city": "Taipei",
-      "network_latency": "141 ms",
-      "download_speed": "14344 kB/s",
-      "asn": "3462"
-    },
-    {
       "ip": "182.224.185.243",
       "port": 443,
       "enable_tls": true,
@@ -2674,17 +2432,6 @@
       "network_latency": "185 ms",
       "download_speed": "10354 kB/s",
       "asn": "63949"
-    },
-    {
-      "ip": "202.148.220.176",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "HKG",
-      "region": "Asia Pacific",
-      "city": "Hong Kong",
-      "network_latency": "153 ms",
-      "download_speed": "14603 kB/s",
-      "asn": "TW_CIDR"
     },
     {
       "ip": "216.24.188.6",
@@ -2817,17 +2564,6 @@
       "network_latency": "8 ms",
       "download_speed": "233122 kB/s",
       "asn": "25820"
-    },
-    {
-      "ip": "203.69.11.65",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "KHH",
-      "region": "Asia Pacific",
-      "city": "Kaohsiung City",
-      "network_latency": "130 ms",
-      "download_speed": "15411 kB/s",
-      "asn": "3462"
     },
     {
       "ip": "35.206.244.144",
@@ -3050,28 +2786,6 @@
       "asn": "25820"
     },
     {
-      "ip": "220.130.204.205",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "KHH",
-      "region": "Asia Pacific",
-      "city": "Kaohsiung City",
-      "network_latency": "188 ms",
-      "download_speed": "9226 kB/s",
-      "asn": "3462"
-    },
-    {
-      "ip": "36.230.2.161",
-      "port": 8443,
-      "enable_tls": true,
-      "data_center": "TPE",
-      "region": "Asia Pacific",
-      "city": "Taipei",
-      "network_latency": "174 ms",
-      "download_speed": "7775 kB/s",
-      "asn": "3462"
-    },
-    {
       "ip": "141.98.197.78",
       "port": 443,
       "enable_tls": true,
@@ -3092,6 +2806,17 @@
       "network_latency": "163 ms",
       "download_speed": "16036 kB/s",
       "asn": "932"
+    },
+    {
+      "ip": "52.193.152.140",
+      "port": 443,
+      "enable_tls": "true",
+      "data_center": "NRT",
+      "region": "Asia Pacific",
+      "city": "Tokyo",
+      "latency": "484.08 ms",
+      "download_speed": "14913.38 kB/s",
+      "asn": "fofa-jp"
     },
     {
       "ip": "154.17.10.75",
@@ -3270,17 +2995,6 @@
       "asn": "25820"
     },
     {
-      "ip": "203.69.11.67",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "KHH",
-      "region": "Asia Pacific",
-      "city": "Kaohsiung City",
-      "network_latency": "133 ms",
-      "download_speed": "7103 kB/s",
-      "asn": "3462"
-    },
-    {
       "ip": "67.216.206.14",
       "port": 443,
       "enable_tls": true,
@@ -3336,17 +3050,6 @@
       "asn": "3462"
     },
     {
-      "ip": "211.75.198.214",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "KHH",
-      "region": "Asia Pacific",
-      "city": "Kaohsiung City",
-      "network_latency": "131 ms",
-      "download_speed": "11716 kB/s",
-      "asn": "3462"
-    },
-    {
       "ip": "211.76.176.104",
       "port": 8443,
       "enable_tls": true,
@@ -3378,17 +3081,6 @@
       "network_latency": "97 ms",
       "download_speed": "21836 kB/s",
       "asn": "31898"
-    },
-    {
-      "ip": "211.75.198.210",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "KHH",
-      "region": "Asia Pacific",
-      "city": "Kaohsiung City",
-      "network_latency": "134 ms",
-      "download_speed": "8330 kB/s",
-      "asn": "3462"
     },
     {
       "ip": "176.122.158.92",
@@ -3501,17 +3193,6 @@
       "asn": "932"
     },
     {
-      "ip": "59.120.87.102",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "KHH",
-      "region": "Asia Pacific",
-      "city": "Kaohsiung City",
-      "network_latency": "175 ms",
-      "download_speed": "10407 kB/s",
-      "asn": "3462"
-    },
-    {
       "ip": "154.205.144.113",
       "port": 443,
       "enable_tls": true,
@@ -3598,28 +3279,6 @@
       "network_latency": "178 ms",
       "download_speed": "10397 kB/s",
       "asn": "4760"
-    },
-    {
-      "ip": "162.211.231.132",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "AMS",
-      "region": "Europe",
-      "city": "Amsterdam",
-      "network_latency": "95 ms",
-      "download_speed": "46216 kB/s",
-      "asn": "25820"
-    },
-    {
-      "ip": "59.120.87.98",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "KHH",
-      "region": "Asia Pacific",
-      "city": "Kaohsiung City",
-      "network_latency": "182 ms",
-      "download_speed": "20762 kB/s",
-      "asn": "3462"
     },
     {
       "ip": "104.243.20.196",
@@ -3840,17 +3499,6 @@
       "network_latency": "157 ms",
       "download_speed": "11666 kB/s",
       "asn": "45102"
-    },
-    {
-      "ip": "118.166.4.43",
-      "port": 8443,
-      "enable_tls": true,
-      "data_center": "TPE",
-      "region": "Asia Pacific",
-      "city": "Taipei",
-      "network_latency": "137 ms",
-      "download_speed": "21525 kB/s",
-      "asn": "3462"
     },
     {
       "ip": "103.127.218.239",
@@ -4139,17 +3787,6 @@
       "asn": "4785"
     },
     {
-      "ip": "220.130.204.207",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "KHH",
-      "region": "Asia Pacific",
-      "city": "Kaohsiung City",
-      "network_latency": "188 ms",
-      "download_speed": "11344 kB/s",
-      "asn": "3462"
-    },
-    {
       "ip": "139.162.21.237",
       "port": 443,
       "enable_tls": true,
@@ -4183,17 +3820,6 @@
       "asn": "9312"
     },
     {
-      "ip": "103.158.228.168",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "HKG",
-      "region": "Asia Pacific",
-      "city": "Hong Kong",
-      "network_latency": "186 ms",
-      "download_speed": "23958 kB/s",
-      "asn": "TW_CIDR"
-    },
-    {
       "ip": "162.219.123.28",
       "port": 443,
       "enable_tls": true,
@@ -4214,17 +3840,6 @@
       "network_latency": "227 ms",
       "download_speed": "4566 kB/s",
       "asn": "132203"
-    },
-    {
-      "ip": "59.120.87.99",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "KHH",
-      "region": "Asia Pacific",
-      "city": "Kaohsiung City",
-      "network_latency": "179 ms",
-      "download_speed": "14744 kB/s",
-      "asn": "3462"
     },
     {
       "ip": "158.101.132.216",
@@ -4258,17 +3873,6 @@
       "network_latency": "139 ms",
       "download_speed": "13967 kB/s",
       "asn": "4760"
-    },
-    {
-      "ip": "35.206.217.240",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "TPE",
-      "region": "Asia Pacific",
-      "city": "Taipei",
-      "network_latency": "139 ms",
-      "download_speed": "38550 kB/s",
-      "asn": "19527"
     },
     {
       "ip": "35.206.229.57",
@@ -4434,28 +4038,6 @@
       "network_latency": "154 ms",
       "download_speed": "7939 kB/s",
       "asn": "SG_CIDR"
-    },
-    {
-      "ip": "211.75.198.211",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "KHH",
-      "region": "Asia Pacific",
-      "city": "Kaohsiung City",
-      "network_latency": "130 ms",
-      "download_speed": "12955 kB/s",
-      "asn": "3462"
-    },
-    {
-      "ip": "211.75.198.209",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "KHH",
-      "region": "Asia Pacific",
-      "city": "Kaohsiung City",
-      "network_latency": "130 ms",
-      "download_speed": "6521 kB/s",
-      "asn": "3462"
     },
     {
       "ip": "212.81.47.242",
@@ -4700,6 +4282,17 @@
       "asn": "25820"
     },
     {
+      "ip": "59.127.177.184",
+      "port": 443,
+      "enable_tls": true,
+      "data_center": "TPE",
+      "region": "Asia Pacific",
+      "city": "Taipei",
+      "network_latency": "195 ms",
+      "download_speed": "3592 kB/s",
+      "asn": "TW_CIDR"
+    },
+    {
       "ip": "104.224.170.119",
       "port": 443,
       "enable_tls": true,
@@ -4753,17 +4346,6 @@
       "network_latency": "121 ms",
       "download_speed": "0 kB/s",
       "asn": "25820"
-    },
-    {
-      "ip": "23.27.48.235",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "HKG",
-      "region": "Asia Pacific",
-      "city": "Hong Kong",
-      "network_latency": "275 ms",
-      "download_speed": "19 kB/s",
-      "asn": "9312"
     },
     {
       "ip": "61.47.83.74",
@@ -4865,6 +4447,17 @@
       "asn": "9312"
     },
     {
+      "ip": "138.2.101.156",
+      "port": 443,
+      "enable_tls": true,
+      "data_center": "SIN",
+      "region": "Asia Pacific",
+      "city": "Singapore",
+      "network_latency": "235 ms",
+      "download_speed": "21106 kB/s",
+      "asn": "31898"
+    },
+    {
       "ip": "150.242.90.144",
       "port": 443,
       "enable_tls": true,
@@ -4896,17 +4489,6 @@
       "network_latency": "221 ms",
       "download_speed": "2801 kB/s",
       "asn": "SG_CIDR"
-    },
-    {
-      "ip": "36.230.49.94",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "TPE",
-      "region": "Asia Pacific",
-      "city": "Taipei",
-      "network_latency": "167 ms",
-      "download_speed": "7258 kB/s",
-      "asn": "3462"
     },
     {
       "ip": "74.211.106.65",
@@ -5041,17 +4623,6 @@
       "asn": "SG_CIDR"
     },
     {
-      "ip": "203.69.11.64",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "KHH",
-      "region": "Asia Pacific",
-      "city": "Kaohsiung City",
-      "network_latency": "129 ms",
-      "download_speed": "13123 kB/s",
-      "asn": "3462"
-    },
-    {
       "ip": "185.92.47.127",
       "port": 8443,
       "enable_tls": true,
@@ -5083,17 +4654,6 @@
       "network_latency": "47 ms",
       "download_speed": "91506 kB/s",
       "asn": "906"
-    },
-    {
-      "ip": "103.177.33.137",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "HKG",
-      "region": "Asia Pacific",
-      "city": "Hong Kong",
-      "network_latency": "222 ms",
-      "download_speed": "7049 kB/s",
-      "asn": "TW_CIDR"
     },
     {
       "ip": "216.24.180.126",
@@ -5160,17 +4720,6 @@
       "network_latency": "155 ms",
       "download_speed": "9207 kB/s",
       "asn": "SG_CIDR"
-    },
-    {
-      "ip": "59.120.87.140",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "KHH",
-      "region": "Asia Pacific",
-      "city": "Kaohsiung City",
-      "network_latency": "174 ms",
-      "download_speed": "12544 kB/s",
-      "asn": "3462"
     },
     {
       "ip": "154.17.2.46",
