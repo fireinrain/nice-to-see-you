@@ -1,6 +1,6 @@
 {
   "counts": 485,
-  "last_check": "2026-12-30 05:10:11",
+  "last_check": "2026-12-30 12:43:39",
   "data": [
     {
       "ip": "35.206.241.39",
@@ -1420,17 +1420,6 @@
       "network_latency": "221 ms",
       "download_speed": "34308 kB/s",
       "asn": "63949"
-    },
-    {
-      "ip": "125.31.3.135",
-      "port": 443,
-      "enable_tls": true,
-      "data_center": "MFM",
-      "region": "Asia Pacific",
-      "city": "Macau",
-      "network_latency": "150 ms",
-      "download_speed": "17515 kB/s",
-      "asn": "4609"
     },
     {
       "ip": "104.105.134.30",
@@ -4808,6 +4797,17 @@
       "network_latency": "81 ms",
       "download_speed": "65233 kB/s",
       "asn": "25820"
+    },
+    {
+      "ip": "59.127.177.184",
+      "port": 443,
+      "enable_tls": true,
+      "data_center": "TPE",
+      "region": "Asia Pacific",
+      "city": "Taipei",
+      "network_latency": "195 ms",
+      "download_speed": "3592 kB/s",
+      "asn": "TW_CIDR"
     },
     {
       "ip": "104.224.170.119",
